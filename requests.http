@@ -1,0 +1,59 @@
+### Criar usuário
+POST http://localhost:3000/usuarios
+Content-Type: application/json
+
+{
+  "nome": "Lucas Borin",
+  "email": "lucas@gmail.com",
+  "senha": "123456"
+}
+
+### Listar usuários
+GET http://localhost:3000/usuarios
+
+### Buscar usuário por ID
+GET http://localhost:3000/usuarios/1
+
+### Atualizar usuário
+PUT http://localhost:3000/usuarios/1
+Content-Type: application/json
+
+{
+  "nome": "Lucas Borin de Oliveira",
+  "email": "lucas.borin@gmail.com",
+  "senha": "novaSenha123"
+}
+
+### Deletar usuário
+DELETE http://localhost:3000/usuarios/1
+
+### Criar produto
+POST http://localhost:3000/produtos
+Content-Type: application/json
+
+{
+  "nome": "Whey Protein Concentrado 900g",
+  "descricao": "Suplemento proteico sabor chocolate.",
+  "preco": 119.90,
+  "quantidade": 20
+}
+
+### Listar produtos
+GET http://localhost:3000/produtos
+
+### Buscar produto por ID
+GET http://localhost:3000/produtos/1
+
+### Atualizar produto
+PUT http://localhost:3000/produtos/1
+Content-Type: application/json
+
+{
+  "nome": "Creatina Monohidratada 300g",
+  "descricao": "Creatina pura para força e desempenho.",
+  "preco": 89.90,
+  "quantidade": 35
+}
+
+### Deletar produto
+DELETE http://localhost:3000/produtos/1

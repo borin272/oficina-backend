@@ -1,0 +1,32 @@
+{
+  "name": "api-loja-suplementos",
+  "version": "1.0.0",
+  "description": "API RESTful para uma loja de suplementos de academia, com CRUD de usuários e produtos.",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "nodemon src/server.js"
+  },
+  "keywords": [
+    "api",
+    "rest",
+    "express",
+    "sqlite",
+    "suplementos",
+    "crud"
+  ],
+  "author": "Lucas Borin de Oliveira",
+  "license": "MIT",
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "sqlite": "^5.1.1",
+    "sqlite3": "^5.1.7",
+    "swagger-ui-express": "^5.0.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.9"
+  }
+}
